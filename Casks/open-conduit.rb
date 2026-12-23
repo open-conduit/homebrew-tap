@@ -9,25 +9,25 @@ cask "open-conduit" do
     end
   end
 
-  version "7.12.0"
+  version "7.13.0"
 
   on_macos do
     on_arm do
-      sha256 "d8ec08b7919ee04a19412e6e1bbd8952c0a4b7ca454c38323d90f21fd47ff695"
+      sha256 "8a0d8a26c8a886779ac4d9555f385ac8a83d74a8db630b3f8a0280c3d5a9ad70"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1dad9d6004bd76f84497a2443f0efc6d2282bd54b0b3c19adfe1f35ff0aa7e7d"
+      sha256 "fc09c94c62d77665b55c5210fab85e57c96c718ce26c528a66c528cfbadfb29e"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "4431ed618affc921b4eebc33a15147a7221bd18b7cf57bf075be15ee9b04f4e9"
+      sha256 "4c5e002d653ba5bdc9f6c54c25810c306769e1ac6a006253f0af2b0073bd4679"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d1cc4d2e06825576e64f007a50fcca4b89d52cae776d66214bfe63694bfb87b8"
+      sha256 "e2aa3c49998e750f22c3a6c0618f64fd1a513e1879a6dc106e98ecaaa28647cd"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -46,7 +46,7 @@ cask "open-conduit" do
       "com.open-conduit.daemon",
     ]
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     Run the daemon in the background (a per-user launchd service that starts at login):
       open-conduit service install
     Upgrades restart it on the new version. Remove it with
