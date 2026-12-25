@@ -9,25 +9,25 @@ cask "open-conduit" do
     end
   end
 
-  version "8.0.2"
+  version "8.1.0"
 
   on_macos do
     on_arm do
-      sha256 "f6f4791c9b9cc1204cd49570d78898e1f38d90e115746c1927e91beecc602623"
+      sha256 "e18c8402219e135611e3fb922610376932db23d5412839be4c60a5e30171f8eb"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d57797027c4627ccce1f3c19124b78f19fdfd2105294dfe4e8e08ae945910a67"
+      sha256 "b03a0b0739a321222ac668b797c5a454d837f2f21b964f43e562d72643d144bd"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "545e0f5f59cb8db10cfbdedbfb39699b4e4b54156846cfc96144dfe3f3c93b2c"
+      sha256 "223373c6fc1e643aca6d5d061a72ea70c2af40460ed908a36240fa8435abe279"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5d8e02c635600f286fd967076bb179211bfa16bf263cbdd6fbef00aa66562fe7"
+      sha256 "37e58a44bb9dfac195139a2e33da9b3976915d61b62404a1e49bd8f1b1726d8e"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -47,7 +47,7 @@ cask "open-conduit" do
     ]
 
   caveats <<~'EOS'
-    Run the daemon in the background (a per-user launchd service that starts at login):
+    Run the daemon in the background (a per-user service that starts at login):
       open-conduit service install
     Upgrades restart it on the new version. Remove it with
     open-conduit service uninstall before brew uninstall, or use brew uninstall --zap.
