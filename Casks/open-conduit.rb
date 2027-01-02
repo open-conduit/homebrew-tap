@@ -9,25 +9,25 @@ cask "open-conduit" do
     end
   end
 
-  version "11.14.0"
+  version "11.15.0"
 
   on_macos do
     on_arm do
-      sha256 "7ddd74b4e1258cad48b9cebfbc5c8d281c20d9fbd643b7e165d12a83e2d8400f"
+      sha256 "8667406f1141b74433daf5218dd45e820269cf05beb20b1bfdd6ac4ffaefc85b"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4f7b77501b2054b5e9b1b69edc4891799799f06fe0a43460686d1107e6a8dc04"
+      sha256 "2d569056f8755984dda4760bbe45876060bea4969d1fa085b94264337946660e"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "61656ea3537af23901d36aa393575346be77356863f12cc7083cb8fbb8ea71eb"
+      sha256 "8d513aadf86a2b9e1032e44b1e7e1f5a34ffb7b89a97a475c2e7a1fdb8ec458a"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "19e76c7572acc2afd68465cdaa20f4d0720e92563625a17c1c6a46cb7775d9e0"
+      sha256 "3cd3d1d29bff27f2c11c53b93de732e3387c858b3d32da789855c956c83c5259"
       url "https://github.com/open-conduit/open-conduit/releases/download/v#{version}/open-conduit_#{version}_linux_amd64.tar.gz"
     end
   end
